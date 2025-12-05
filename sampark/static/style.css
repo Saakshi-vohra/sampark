@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+    margin: 0;
+    padding: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #004aad;
+    color: white;
+}
+
+.hero button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+.form-section {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
